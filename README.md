@@ -45,5 +45,5 @@ Modélisation d'une fiole magique fantasy avec matériaux complexes (verre, liqu
 
 ## Auteure
 
-- **Serena** — [@Aid4n4](https://github.com/Aid4n4)  
+- **Serena Pot** — [@Aid4n4](https://github.com/Aid4n4)  
   Université Lyon 2, 2026
