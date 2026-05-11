@@ -9,17 +9,17 @@ Modélisation d'une fiole magique fantasy avec matériaux complexes (verre, liqu
 
 | Rendu final |
 |:-:|
-| ![Rendu final](POT_Séréna_FioleCompo.jpg) |
+| ![Rendu final](POT_Séréna_FiolePlanche.jpg) |
 
-| Planche de présentation |
+| Différentes vues du projet |
 |:-:|
-| ![Planche](POT_Séréna_FiolePlanche.jpg) |
+| ![Planche](POT_Séréna_FioleCompo.jpg) |
 
 ---
 
 ## Logiciel utilisé
 
-- **Blender** — modélisation, shading, éclairage et rendu (Cycles)
+- **Blender** — modélisation, shading, éclairage et rendu (Eevee)
 
 ---
 
